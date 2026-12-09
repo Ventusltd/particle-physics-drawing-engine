@@ -1,4 +1,4 @@
-# Latest results: 20261209T0554Z (GitHub-hosted, ubuntu-latest)
+# Latest results: 20261209T2118Z (GitHub-hosted, ubuntu-latest)
 
 ![spiral vs stack](latest/spiral-vs-stack.png)
 
@@ -12,16 +12,16 @@
  "spiral": {
   "cells_lit": 802553,
   "peak_per_cell": 4,
-  "seconds": 0.66
+  "seconds": 0.5
  },
  "stack": {
   "cells_lit": 803052,
   "peak_per_cell": 4,
   "tile_px": 512,
-  "seconds": 0.94
+  "seconds": 0.68
  },
  "raster_px": 1024,
- "generated_utc": "2026-12-09T05:54:17Z"
+ "generated_utc": "2026-12-09T21:17:48Z"
 }
 {
  "command": "draw underground",
@@ -30,8 +30,8 @@
  "lines": 11,
  "stations": 341,
  "edges": 314,
- "particles_drawn": 6328,
+ "particles_drawn": 6330,
  "law": "geography then 200 passes of 8-direction edge snapping (step 0.05); edge particles every 0.004; 9 per station",
- "seconds": 4.7,
- "generated_utc": "2026-12-09T05:54:22Z"
+ "seconds": 6.9,
+ "generated_utc": "2026-12-09T21:17:55Z"
 }```
